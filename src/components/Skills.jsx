@@ -52,11 +52,13 @@ function Skills(props) {
                   <h3>{rows.title}</h3>
                   {rows.items.map((item) => (
                     <div key={item.title} style={{ display: 'inline-block' }}>
-                      <img
-                        style={styles.iconStyle}
-                        src={item.icon ? (item.icon.startsWith('/') || item.icon.startsWith('http') ? item.icon : `/${item.icon}`) : ''}
-                        alt={item.title}
-                      />
+                      {item.icon && (
+                        <img
+                          style={styles.iconStyle}
+                          src={item.icon.startsWith('/') || item.icon.startsWith('http') ? item.icon : `/${item.icon}`}
+                          alt=""
+                        />
+                      )}
                       <p>{item.title}</p>
                     </div>
                   ))}

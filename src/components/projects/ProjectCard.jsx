@@ -52,7 +52,7 @@ const ProjectCard = (props) => {
         <Card.Img variant="top" src={project?.image ? (project.image.startsWith('/') || project.image.startsWith('http') ? project.image : `/${project.image}`) : ''} />
         <Card.Body>
           <Card.Title style={styles.cardTitleStyle}>{project.title}</Card.Title>
-          <Card.Text style={styles.cardTextStyle}>
+          <Card.Text as="div" style={styles.cardTextStyle}>
             {parseBodyText(project.bodyText)}
           </Card.Text>
         </Card.Body>

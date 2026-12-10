@@ -1,13 +1,39 @@
 {
     "experiences": [
         {
+            "title": "API Data Integrator",
+            "subtitle": "Independent Project",
+            "workType": "Independent",
+            "workDescription": [
+                "Developed a self-hosted API integration platform based on Hoppscotch to automate extraction, transformation, monitoring, and synchronization of API data with relational databases.",
+                "Built a FastAPI microservice to process JSON, CSV, Excel, and other formats, with automatic type inference and database column mapping.",
+                "Implemented secure database connections, transactional batch imports, upserts, rollback, and execution audit logging.",
+                "Developed scheduled API execution with configurable policies, health checks, SLA and latency monitoring, incident management, and an interactive dashboard.",
+                "Integrated PostgreSQL, MySQL, SQL Server, and SQLite with encrypted credential storage and JWT authentication.",
+                "Technologies: Python, FastAPI, Pandas, SQLAlchemy, PostgreSQL, Vue.js, TypeScript, NestJS, Prisma, APScheduler, Docker."
+            ],
+            "dateText": "07/2026 – Present"
+        },
+        {
+            "title": "Open-Source MLOps / LLMOps Platform",
+            "subtitle": "Isfahan Municipality ICT Organization",
+            "workType": "Independent Project",
+            "workDescription": [
+                "Designed and deployed an open-source platform for end-to-end LLM lifecycle management, integrating MLflow, MinIO, PostgreSQL, and llama.cpp for experiment tracking, model versioning, artifact management, and API-based inference.",
+                "Containerized the infrastructure and implemented centralized monitoring and observability with Prometheus and Grafana.",
+                "Technologies: Python, Docker, MLflow, llama.cpp, MinIO, PostgreSQL, Prometheus, Grafana, Ubuntu Linux."
+            ],
+            "dateText": "01/2026 – 06/2026"
+        },
+        {
             "title": "Full-Stack Developer",
             "subtitle": "Freelancer",
             "workType": "Freelance",
             "workDescription": [
-                "Developed the full website for royalstay.net, including database design, backend and frontend development, and DevOps implementation."
+                "Developed the full website for https://royalstay.net, including database design, backend and frontend development, and DevOps implementation.",
+                "Leveraged AI/ML for image processing."
             ],
-            "dateText": "08/2024 – Present"
+            "dateText": "08/2024 – 01/2025"
         },
         {
             "title": "Python Developer & API Platform Manager",
@@ -17,9 +43,11 @@
                 "Led the design, development, and implementation of backend (FastAPI) for seraj.isfahan.ir.",
                 "Managed the full API lifecycle using WSO2 API Manager, including deployment and maintenance.",
                 "Installed and clustered WSO2 API Manager on multiple servers with tools like NGINX, KeepAlive, and Ansible.",
+                "Configured supporting infrastructure including NTP, NFS, and HTTPS certificates and keystores using OpenSSL.",
                 "Enhanced application performance by 50% by optimizing database management with SingleStore, PostgreSQL, and Redis.",
                 "Implemented OAuth and JWT security protocols for authentication and authorization.",
-                "Developed and documented APIs using Swagger (FastAPI) to streamline developer onboarding."
+                "Developed and documented APIs using Swagger (FastAPI) to streamline developer onboarding.",
+                "Created Flask APIs for web services handling more than 1,000 requests per minute."
             ],
             "dateText": "08/2023 – 08/2024"
         },
