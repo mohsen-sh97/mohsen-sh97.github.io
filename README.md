@@ -1,9 +1,9 @@
-# Dev Portfolio  [![GitHub](https://img.shields.io/github/license/mayankagarwal09/dev-portfolio?color=blue)](https://github.com/mayankagarwal09/dev-portfolio/blob/master/LICENSE.md) ![visitors](https://visitor-badge.glitch.me/badge?page_id=mayankagarwal09.dev-portfolio&color=blue)
+# Dev Portfolio  [![GitHub](https://img.shields.io/github/license/mohsen-sh97/mohsen-sh97.github.io?color=blue)](https://github.com/mohsen-sh97/mohsen-sh97.github.io/blob/main/LICENSE.md) ![visitors](https://visitor-badge.glitch.me/badge?page_id=mohsen-sh97.mohsen-sh97.github.io&color=blue)
 
 ## A minimal portfolio template for Developers!
 
 <h2 align="center">
-  <img src="https://github.com/mayankagarwal09/dev-portfolio/blob/master/images/dev-portfolio.gif" alt="Dev Portfolio" />
+    <img src="images/dev-portfolio.gif" alt="Dev Portfolio" />
   <br>
 </h2>
 
@@ -17,7 +17,7 @@
 
 ## Demo
 
-To view the demo: **[click here](https://dev-portfolio-mayankagarwal09.vercel.app)**
+To view the portfolio: **[click here](https://mohsen-sh97.github.io/)**
 
 ## Why do you need a portfolio? ☝️
 
@@ -43,13 +43,10 @@ From your command line, first clone Dev Portfolio:
 
 ```bash
 # Clone the repository
-$ git clone https://github.com/mayankagarwal09/dev-portfolio
+$ git clone https://github.com/mohsen-sh97/mohsen-sh97.github.io
 
 # Move into the repository
-$ cd dev-portfolio
-
-# Remove the current origin repository
-$ git remote remove origin
+$ cd mohsen-sh97.github.io
 ```
 
 After that, you can install the dependencies either using NPM or Yarn.
@@ -224,7 +221,7 @@ It has 2 keys, *logo* and *sections*.
         },
         {
             "network" : "email",
-            "href": "mailto:test@test.com"
+            "href": "mailto:mohsen.shoushtari97@gmail.com"
         }
     ]
 }
@@ -401,17 +398,17 @@ It has 2 keys, *logo* and *sections*.
 {
     "projects" : [
         {
-            "image" : "images/projects/portfolio-poster.png",
+            "image" : "images/projects/portfolio_poster.png",
             "title": "Dev Portfolio",
             "bodyText": "- Developer Portfolio Website made in React\n -  Fully customisable and dynamic, easily change data and images.\n - Dark Mode Support",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/dev-portfolio"
+                    "href": "https://github.com/mohsen-sh97/mohsen-sh97.github.io"
                 },
                 {
                     "text": "Live",
-                    "href": "https://mayankagarwal.me"
+                    "href": "https://mohsen-sh97.github.io/"
                 }
             ],
             "tags" : [
@@ -421,38 +418,35 @@ It has 2 keys, *logo* and *sections*.
             ]
         },
         {
-            "title": "MVVM Sample App",
-            "bodyText": "- An Android App that loads data from mock API and show in both **LinearLayout** and **GridLayout RecyclerView**.\n - Offline support using **Room** DB and **NetworkBoundResource**.\n - Uses the **MVVM** architecture.",
+            "image": "images/projects/royalstay_project.png",
+            "title": "RoyalStay - Visa & Hotel website",
+            "bodyText": "- The RoyalStay website coded with **FastApi**. Hotel providers can sell their hotel and visa specifically for **Dubai**.\n - **React** framework is used for its frontend.\n - Deployed on a local ubuntu server so sometiimes it is down",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/mvvm-sample-app"
+                    "href": "https://github.com/mohsen-sh97/royalstay_frontend"
                 }
             ],
             "tags" : [
-                "Kotlin",
-                "Android",
-                "MVVM",
-                "Room",
-                "Coroutines",
-                "Flow",
-                "Hilt-Dagger",
-                "NetworkBoundResource"
+                "Python",
+                "FastApi",
+                "BootStrap",
+                "React",
+                "Nginx"
             ]
         },
         {
-            "title": "Task Tracker",
-            "bodyText": "- A simple Task Tracker web app made with **Angular 12**.\n - Uses **mock JSON server** to get, add, delete or update tasks.",
+            "image": "images/projects/domino.png",
+            "title": "Domino matrix",
+            "bodyText": "- A code that give you the minimum number of dominoes you should fell in matrix structure to start a domino effect.\n - The program is fully coded with **Python** and the **Logic** is noteworthy.",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/task-tracker-app"
+                    "href": "https://github.com/mohsen-sh97/dominoes"
                 }
             ],
             "tags" : [
-                "TypeScript",
-                "Angular 12",
-                "JavaScript"
+                "Python"
             ]
         }
     ]
@@ -545,17 +539,17 @@ Once you finish your setup. You need to put your website online!
 
 I highly recommend to use [Vercel](https://vercel.app) because it is super easy.
 
-## Notable Portfolios made using this template
+## Portfolio
 
-- [Mayank Agarwal](https://mayankagarwal09.com)
+- [Mohsen Shooshtari](https://mohsen-sh97.github.io/)
 
-## Authors
+## Portfolio Owner
 
-- **Mayank Agarwal** - [https://github.com/mayankagarwal09](https://github.com/mayankagarwal09)
+- **Mohsen Shooshtari** - [GitHub](https://github.com/mohsen-sh97) | [LinkedIn](https://www.linkedin.com/in/mohsen-shooshtari) | [Email](mailto:mohsen.shoushtari97@gmail.com)
 
 ## Support
 
-If you find a bug, feel free to [open an issue](https://github.com/mayankagarwal09/dev-portfolio/issues) in this repository.
+If you find a bug, feel free to [open an issue](https://github.com/mohsen-sh97/mohsen-sh97.github.io/issues) in this repository.
 
 ## License 📄
 
