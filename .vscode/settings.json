@@ -1,0 +1,6 @@
+{
+    "antigravity.enableTelemetry": false,
+    "extensions.autoCheckUpdates": false,
+    "extensions.autoUpdate": "none",
+    "update.mode": "manual"
+}
