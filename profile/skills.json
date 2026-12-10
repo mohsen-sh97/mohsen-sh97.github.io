@@ -32,6 +32,10 @@
                 {
                     "icon": "images/skills/redis.png",
                     "title": "Redis"
+                },
+                {
+                    "icon": "images/skills/mssql.svg",
+                    "title": "SQL Server"
                 }
         ]},
         {
@@ -56,6 +60,43 @@
                 {
                     "icon": "images/skills/Linux.png",
                     "title": "Linux"
+                },
+                {
+                    "icon": "images/skills/flask.svg",
+                    "title": "Flask"
+                },
+                {
+                    "icon": "images/skills/swagger.svg",
+                    "title": "REST APIs"
+                },
+                {
+                    "icon": "images/skills/typescript.png",
+                    "title": "TypeScript"
+                },
+                {
+                    "icon": "images/skills/nextjs.svg",
+                    "title": "Next.js"
+                }
+            ]
+        },
+        {
+            "title": "Data, AI & LLMOps",
+            "items": [
+                {
+                    "icon": "images/skills/pandas.svg",
+                    "title": "Pandas"
+                },
+                {
+                    "icon": "images/skills/sqlalchemy.svg",
+                    "title": "SQLAlchemy"
+                },
+                {
+                    "icon": "images/skills/mlflow.svg",
+                    "title": "MLflow"
+                },
+                {
+                    "icon": "images/skills/llama.svg",
+                    "title": "llama.cpp"
                 }
             ]
         },
@@ -64,7 +105,7 @@
             "items": [
                 {
                     "icon": "images/skills/wso2.png",
-                    "title": "WSO2"
+                    "title": "WSO2 (API Manager)"
                 },
                 {
                     "icon": "images/skills/nginx.svg",
@@ -85,6 +126,32 @@
                 {
                     "icon": "images/skills/kafka.png",
                     "title": "KafKa"
+                },
+                {
+                    "icon": "images/skills/prometheus.svg",
+                    "title": "Prometheus"
+                },
+                {
+                    "icon": "images/skills/grafana.svg",
+                    "title": "Grafana"
+                },
+                {
+                    "icon": "images/skills/gitlab.svg",
+                    "title": "GitLab"
+                }
+            ]
+        },
+        {
+            "title": "Languages",
+            "items": [
+                {
+                    "title": "English"
+                },
+                {
+                    "title": "Arabic"
+                },
+                {
+                    "title": "Persian"
                 }
             ]
     }

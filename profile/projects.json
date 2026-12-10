@@ -1,6 +1,31 @@
 {
     "projects" : [
         {
+            "image": "images/projects/api_data_integrator.gif",
+            "title": "API Data Integrator",
+            "bodyText": "- A self-hosted API integration platform for automating extraction, transformation, monitoring, and synchronization of API data with relational databases.\n- Includes a FastAPI service for JSON, CSV, and Excel processing, automatic type inference, database mapping, and transactional batch imports.\n- Supports scheduled execution, health checks, SLA and latency monitoring, incident management, and an interactive dashboard.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/mohsen-sh97/API_Data_Integrator"
+                },
+                {
+                    "text": "Live",
+                    "href": "https://mohsen-sh97.github.io/API-Data-Integrator/"
+                }
+            ],
+            "tags": [
+                "Python",
+                "FastAPI",
+                "Pandas",
+                "SQLAlchemy",
+                "PostgreSQL",
+                "Vue.js",
+                "TypeScript",
+                "Docker"
+            ]
+        },
+        {
             "image" : "images/projects/portfolio_poster.png",
             "title": "Dev Portfolio",
             "bodyText": "- Developer Portfolio Website made in React\n -  Fully customisable and dynamic, easily change data and images.\n - Dark Mode Support",
