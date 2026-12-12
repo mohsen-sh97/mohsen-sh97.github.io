@@ -34,10 +34,8 @@
                     "title": "Redis"
                 },
                 {
+                    "icon": "images/skills/mssql.svg",
                     "title": "SQL Server"
-                },
-                {
-                    "title": "SQLite"
                 }
         ]},
         {
@@ -64,27 +62,19 @@
                     "title": "Linux"
                 },
                 {
-                    "icon": "images/skills/python.png",
+                    "icon": "images/skills/flask.svg",
                     "title": "Flask"
                 },
                 {
-                    "icon": "images/skills/FastAPI.png",
+                    "icon": "images/skills/swagger.svg",
                     "title": "REST APIs"
-                },
-                {
-                    "icon": "images/skills/js.png",
-                    "title": "Vue.js"
                 },
                 {
                     "icon": "images/skills/typescript.png",
                     "title": "TypeScript"
                 },
                 {
-                    "icon": "images/skills/nodejs.png",
-                    "title": "NestJS"
-                },
-                {
-                    "icon": "images/skills/nodejs.png",
+                    "icon": "images/skills/nextjs.svg",
                     "title": "Next.js"
                 }
             ]
@@ -93,24 +83,19 @@
             "title": "Data, AI & LLMOps",
             "items": [
                 {
-                    "icon": "images/skills/python.png",
+                    "icon": "images/skills/pandas.svg",
                     "title": "Pandas"
                 },
                 {
-                    "icon": "images/skills/python.png",
+                    "icon": "images/skills/sqlalchemy.svg",
                     "title": "SQLAlchemy"
                 },
                 {
+                    "icon": "images/skills/mlflow.svg",
                     "title": "MLflow"
                 },
                 {
-                    "title": "MinIO"
-                },
-                {
-                    "title": "LLMOps"
-                },
-                {
-                    "icon": "images/skills/python.png",
+                    "icon": "images/skills/llama.svg",
                     "title": "llama.cpp"
                 }
             ]
@@ -143,19 +128,15 @@
                     "title": "KafKa"
                 },
                 {
+                    "icon": "images/skills/prometheus.svg",
                     "title": "Prometheus"
                 },
                 {
+                    "icon": "images/skills/grafana.svg",
                     "title": "Grafana"
                 },
                 {
-                    "title": "OAuth"
-                },
-                {
-                    "title": "JWT"
-                },
-                {
-                    "icon": "images/skills/git.png",
+                    "icon": "images/skills/gitlab.svg",
                     "title": "GitLab"
                 }
             ]

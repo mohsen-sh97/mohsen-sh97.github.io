@@ -1,8 +1,8 @@
 {
     "logo" : {
-        "source": "images/logo.png",
-        "height" : 45,
-        "width" : 50
+        "source": "images/sherkat_Logo_trimmed.png",
+        "height" : 36,
+        "width" : 110
     },
     "sections": [
         {
